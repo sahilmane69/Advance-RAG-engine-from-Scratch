@@ -1,0 +1,10 @@
+numpy
+pypdf
+torch
+sentence-transformers
+transformers>=4.45,<5
+safetensors
+fastapi
+uvicorn
+pytest
+
