@@ -79,6 +79,9 @@ class LocalGenerator:
         new_tokens = output[0, inputs["input_ids"].shape[1]:]
         answer = self.tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
         cited = set(re.findall(r"\[(S\d+)\]", answer))
+        print("RAW MODEL ANSWER:", repr(answer))
+        print("DETECTED CITATIONS:", cited)
+        print("AVAILABLE SOURCES:", list(sources))
 
         # Mechanical check: valid IDs only. This is NOT a factual entailment check.
         if not answer or answer == ABSTAIN or not cited or not cited <= sources.keys():
