@@ -1,0 +1,8 @@
+[
+  {"question": "What happens when a pod exceeds its memory limit?", "relevant": ["kubernetes.md"]},
+  {"question": "Which technology scrapes time-series metrics?", "relevant": ["observability.md"]},
+  {"question": "How does a Docker container differ from an image?", "relevant": ["docker.md"]},
+  {"question": "What provides a stable endpoint for selected pods?", "relevant": ["kubernetes.md"]},
+  {"question": "How can data persist after removing a container?", "relevant": ["docker.md"]},
+  {"question": "Which tool visualizes Prometheus data?", "relevant": ["observability.md"]}
+]
